@@ -1,0 +1,678 @@
+/* === Grundstil för texter === */
+/* Länk till typsnitt */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@200;300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+
+
+body {
+    /* Typsnitt för brödtext */
+    font-family: 'Open sans', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #FBD9E5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Typsnitt för rubriker */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Crimson Pro', serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: #222;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+}
+
+/* Specifika stilar för olika rubriknivåer */
+h1 {
+    margin: 0 0 5px 0;
+    font-weight: 800;
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 2rem;
+    text-align: center;
+}
+
+h3 {
+    font-weight: 400;
+    font-size: 1.75rem;
+}
+
+/* Hero text */
+.hero-text {
+    color: #fbf4eb;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin: 0;
+    z-index: 1;
+    transform: translateY(100px);
+}
+
+/* === Navigationsmeny === */
+/* Logga i navigationsmenyn */
+nav {
+    background-color: #C43670;
+    padding: 0.5rem 1rem;
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.nav-logo {
+    height: 70px;
+    width: auto;
+    margin-right: 2rem;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigationslänkar */
+.nav-list a {
+    text-decoration: none;
+    color: #fbf4eb;
+    padding: 0.8rem 1.5rem;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    letter-spacing: 2.5px;
+    display: block;
+}
+
+.nav-list a:hover {
+    color: #fbf4eb;
+    background-color: rgba(214, 90, 143, 1);
+    ;
+}
+
+/* === Hem - sidan === */
+/* Hero bild */
+.hero {
+    position: relative;
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.hero-text {
+    color: #fbf4eb;
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin: 0;
+    z-index: 2;
+    transform: translateY(100px);
+    position: relative;
+}
+
+.arrow-down {
+    position: relative;
+    z-index: 2;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Pil nedåt under hero sektionen */
+.arrow-down {
+    color: #C43670;
+    font-size: 4rem;
+    margin-top: 250px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* Större bakgrund i text sektion*/
+.hem {
+    padding: 10px 10px;
+    min-height: 300px;
+    margin-bottom: 60px;
+}
+
+.hem-text {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+.hem-first {
+    margin-top: 50px;
+}
+
+/* === Kontakt - sidan === */
+/* Kontaktformulär styling */
+.contact-form {
+    max-width: 720px;
+    margin: 20px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form label {
+    font-weight: 600;
+    color: #222;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"] {
+    padding: 10px 12px;
+    border: 1px solid #dca0b7;
+    border-radius: 6px;
+    background-color: #fff7f9;
+    font-size: 1rem;
+    font-family: 'Open Sans', sans-serif;
+    color: #222;
+}
+
+/* Textruta */
+.contact-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #dca0b7;
+    border-radius: 6px;
+    background-color: #fff7f9;
+    font-size: 1rem;
+    font-family: 'Open Sans', sans-serif;
+    color: #222;
+    resize: none;
+    overflow: auto;
+}
+
+/* Skicka knapp */
+.contact-form button {
+    background-color: #C43670;
+    color: #fbf4eb;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 80px 12px;
+        min-height: 250px;
+    }
+
+    .contact-form {
+        padding: 0 12px;
+        gap: 8px;
+    }
+}
+
+/* === Process-steg (Vågrät layout) === */
+/* Sektion för "Hur går det till?" - centrerad rubrik */
+.hur-gar-det-till {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.hur-gar-det-till h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* 1. Flexbox på container för att lägga till elementen i rad */
+.process-steps {
+    display: flex;
+    justify-content: space-between;
+    /* Sprider ut stegen jämnt */
+    align-items: flex-start;
+    margin: 50px auto;
+    /* Center containern */
+    padding: 0 20px;
+    max-width: 1200px;
+    /* justera bredden för bättre utseende */
+}
+
+/* 2. Ge varje steg en jämn del av utrymme */
+.step {
+    flex-basis: 22%;
+    /* Ger varje steg 22% av containerns bredd */
+    text-align: center;
+    padding: 20px;
+}
+
+/* 3. Anpassa ikonen och rubriken */
+.step-icon {
+    font-size: 2.5em;
+    display: block;
+    margin: 0 auto 15px auto;
+    color: #C43670;
+    /* Använd accentfärg för ikonen */
+}
+
+.step h3 {
+    font-size: 1.3em;
+    font-weight: 500;
+    margin-top: 10px;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.step p {
+    font-size: 1.05em;
+    line-height: 1.85;
+    color: #333;
+}
+
+/* --- Responsiv design Mobil  --- */
+/* Stapla stegen vågrätt när skärmen blir för smal */
+@media (max-width: 800px) {
+    .process-steps {
+        flex-direction: column;
+        /* Byter till vågrätt stapling */
+    }
+
+    .step {
+        flex-basis: auto;
+        margin-bottom: 35px;
+        text-align: left;
+        /* responsiv mobil design anpassad för vänster sida */
+        padding: 15px;
+    }
+
+    .step p {
+        line-height: 1.8;
+    }
+
+    .hur-gar-det-till h2 {
+        text-align: center;
+    }
+
+    .hem p {
+        max-width: 900px;
+        margin: 0 auto;
+        font-size: 1.15rem;
+        line-height: 1.9;
+        color: #333;
+    }
+
+    /* Center only the intro paragraph on the home page */
+    .home-intro {
+        text-align: center;
+    }
+}
+
+/* === Pilar mellan stegen === */
+/* Använder accentfärg (#C43670) för stilrena, smalare pilar med mjuk glide-animation. */
+.process-steps {
+    position: relative;
+}
+
+.step {
+    position: relative;
+}
+
+/* Mjuk glide-animation för stilren rörelse (horisontell) */
+@keyframes glide {
+    0% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+
+    50% {
+        opacity: 0.88;
+        transform: translateX(6px) scale(0.998);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* Horisontell pil ovanför steget (desktop) - samma stil som hem-sidan */
+.step:not(:last-child)::after {
+    content: "→";
+    position: absolute;
+    right: -40px;
+    /* horisontell placering mellan steg */
+    top: -50px;
+    /* placera pilen ovanför steget */
+    color: #C43670;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1;
+    pointer-events: none;
+    animation: glide 1.2s ease-in-out infinite;
+}
+
+/* Mobil: vertikal, smal pil ovanför varje staplat steg med subtil glide (vertikal) */
+@keyframes glide-vertical {
+    0% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        opacity: 0.88;
+        transform: translateY(6px) scale(0.998);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 800px) {
+    .step:not(:last-child)::after {
+        content: "↓";
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+        top: -40px;
+        /* placera pilen ovanför steget */
+        bottom: auto;
+        color: #C43670;
+        font-size: 3rem;
+        font-weight: bold;
+        line-height: 1;
+        width: auto;
+        height: auto;
+        animation: glide-vertical 1.2s ease-in-out infinite;
+    }
+}
+
+/* === OM OSS - sida === */
+/* Rubrik för about-sidan */
+.about-page {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 40px;
+}
+
+/* Introduktionstexten */
+.intro-text {
+    text-align: center;
+}
+
+/* Sidans huvudtitel */
+.about-page .page-title {
+    font-family: 'Crimson Pro', serif;
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.about-page .text-block {
+    padding: 0;
+    margin-bottom: 20px;
+    border: none;
+    background: none;
+    box-shadow: none;
+}
+
+.about-page .text-block p {
+    margin: 0 0 16px 0;
+    color: #222;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Centrera introduktionstexten på about-sidan */
+.about-page .text-block .intro-center {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.15rem;
+    line-height: 1.6;
+    padding: 6px 12px;
+}
+
+@media (max-width: 800px) {
+    .about-page .text-block .intro-center {
+        max-width: 90%;
+        font-size: 1rem;
+        padding: 4px 8px;
+    }
+}
+
+/* Bild  */
+.about-page .image-placeholder {
+    width: 100%;
+    height: 320px;
+    background: #C43670;
+    border-radius: 5px;
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #777;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 0.95rem;
+}
+
+/* Liten notis */
+.about-page .small-note {
+    text-align: center;
+    color: #666;
+    margin-top: 18px;
+    font-size: 0.95rem;
+}
+
+/* text + bild */
+
+.text-image-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 40px 0;
+}
+
+/* textdelen */
+.text-image-row .text {
+    flex: 1;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* bild */
+.text-image-row .image-placeholder {
+    width: 480px;
+    height: 270px;
+    border: #C43670 5px solid;
+    padding: 3px;
+}
+
+/* Bild till vänster */
+.text-left img-placeholder {
+    order: 1;
+}
+
+/* Bild till höger */
+.text-right img-placeholder {
+    order: 2;
+}
+
+/* === Contact - sidan === */
+/* Contact-sektionens styling */
+.contact {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 40px;
+}
+
+.contact h2 {
+    font-family: 'Crimson Pro', serif;
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.contact h3 {
+    font-family: 'Crimson Pro', serif;
+    font-size: 1.5rem;
+    color: #222;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Kontaktformulär styling */
+
+.contact>p {
+    max-width: 800px;
+    margin: 15px auto;
+    text-align: center;
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.contact-form {
+    max-width: 720px;
+    margin: 20px auto 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-form label {
+    font-weight: 600;
+    color: #222;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"] {
+    padding: 10px 12px;
+    border: 1px solid #dca0b7;
+    border-radius: 6px;
+    background-color: #fff7f9;
+    font-size: 1rem;
+    font-family: 'Open Sans', sans-serif;
+    color: #222;
+}
+
+/* Textruta */
+.contact-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #dca0b7;
+    border-radius: 6px;
+    background-color: #fff7f9;
+    font-size: 1rem;
+    font-family: 'Open Sans', sans-serif;
+    color: #222;
+    resize: none;
+    overflow: auto;
+}
+
+/* Skicka knapp */
+.contact-form button {
+    background-color: #C43670;
+    color: #fbf4eb;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 80px 12px;
+        min-height: 250px;
+    }
+
+    .contact-form {
+        padding: 0 12px;
+        gap: 8px;
+    }
+
+    .contact {
+        padding: 20px 20px;
+    }
+
+    .contact h2 {
+        font-size: 1.8rem;
+        margin-bottom: 20px;
+    }
+
+    .contact h3 {
+        font-size: 1.2rem;
+        margin-top: 20px;
+    }
+
+    .contact>p {
+        font-size: 0.95rem;
+        padding: 0 10px;
+    }
+}
+
+/* === Footer === */
+.logga-footer {
+    height: 200px;
+    width: auto;
+    margin: 0 auto 2px auto;
+    display: flex;
+    justify-content: center;
+}
+
+footer {
+    color: #333;
+    text-align: center;
+    padding: 1rem 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 0.5rem;
+    border-top: none;
+}
+
+footer::before {
+    content: '';
+    display: block;
+    height: 2px;
+    background-color: #C43670;
+    position: absolute;
+    top: 0;
+    left: 50px;
+    right: 50px;
+}
